@@ -1,0 +1,2 @@
+- [Inquirer](https://github.com/SBoudrias/Inquirer.js) 通用的交互式命令行用户界面。
+- [Commander](https://github.com/tj/commander.js) 完整的 node.js 命令行解决方案。
