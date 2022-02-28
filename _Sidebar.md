@@ -12,4 +12,4 @@
         - [Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-JS-Animate)
 - Afterend 后端
     - NodeJs
-        - [Command](https://github.com/virzs/awesome/wiki/Awsome-NodeJs-Command)
+        - [Command 命令行](https://github.com/virzs/awesome/wiki/Awsome-NodeJs-Command)
