@@ -1,0 +1,1 @@
+- [animate.css](https://github.com/animate-css/animate.css) - 跨浏览器CSS动画库。简单易用。 ![](https://img.shields.io/github/stars/animate-css/animate.css.svg?style=social&label=Star)
