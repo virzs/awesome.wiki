@@ -1,0 +1,8 @@
+- [Numeral.js](https://github.com/adamwdraper/Numeral-js) - 格式化和操作数字。 ![](https://img.shields.io/github/stars/adamwdraper/Numeral-js.svg?style=social&label=Star)
+- [bignumber.js](https://github.com/MikeMcl/bignumber.js) - 用于任意精度十进制和非十进制算术的 JavaScript 库。 ![](https://img.shields.io/github/stars/MikeMcl/bignumber.js.svg?style=social&label=Star)
+- [decimal.js](https://github.com/MikeMcl/decimal.js) - JavaScript的任意精度的十进制类型。 ![](https://img.shields.io/github/stars/MikeMcl/decimal.js.svg?style=social&label=Star)
+- [big.js](https://github.com/MikeMcl/big.js) - 一个小型，快速的JavaScript库，用于任意精度的十进制算术运算。 ![](https://img.shields.io/github/stars/MikeMcl/big.js.svg?style=social&label=Star)
+- [round-to](https://github.com/sindresorhus/round-to) - 将数字四舍五入到指定的小数位数：`1.234`→1.2`。 ![](https://img.shields.io/github/stars/sindresorhus/round-to.svg?style=social&label=Star)
+- [unique-random](https://github.com/sindresorhus/unique-random) - 生成连续唯一的随机数。 ![](https://img.shields.io/github/stars/sindresorhus/unique-random.svg?style=social&label=Star)
+- [random-int](https://github.com/sindresorhus/random-int) - 生成随机整数。 ![](https://img.shields.io/github/stars/sindresorhus/random-int.svg?style=social&label=Star)
+- [random-float](https://github.com/sindresorhus/random-float) - 生成随机浮点数。 ![](https://img.shields.io/github/stars/sindresorhus/random-float.svg?style=social&label=Star)
