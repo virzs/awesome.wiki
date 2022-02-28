@@ -1,0 +1,1 @@
+LICENSE: [MIT](https://github.com/virzs/awesome/blob/main/LICENSE)
