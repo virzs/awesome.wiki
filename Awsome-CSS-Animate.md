@@ -1,1 +1,4 @@
 - [animate.css](https://github.com/animate-css/animate.css) - 跨浏览器CSS动画库。简单易用。 ![](https://img.shields.io/github/stars/animate-css/animate.css.svg?style=social&label=Star)
+- [Hover.css](https://github.com/IanLunn/Hover) - 一个悬停效果的CSS3集合，可应用于链接、按钮、徽标、SVG、特色图像等。提供CSS、Sass等版本。 ![](https://img.shields.io/github/stars/IanLunn/Hover.svg?style=social&label=Star)
+- [Loaders.css](https://github.com/ConnorAtherton/loaders.css) - 令人愉快的、注重性能的纯 css 加载动画。 ![](https://img.shields.io/github/stars/ConnorAtherton/loaders.css.svg?style=social&label=Star)
+- [csshake](https://github.com/elrumordelaluz/csshake) - 让你的 DOM 颤抖起来。 ![](https://img.shields.io/github/stars/ConnorAtherton/loaders.css.svg?style=social&label=Star)
