@@ -9,5 +9,5 @@
         - Format 格式化
             - [Number 格式化数字](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Number)
             - [Date&&Time 格式化日期时间](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Date&&Time)
-        - Animate 动画
+        - [Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-JS-Animate)
 
