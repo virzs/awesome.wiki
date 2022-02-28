@@ -1,5 +1,5 @@
 - [React](https://github.com/facebook/react) - 用于构建用户界面的 JavaScript 库。 ![](https://img.shields.io/github/stars/facebook/react.svg?style=social&label=Star)
 - [Vue](https://github.com/vuejs/vue) - Vue (读音 /vjuː/，类似于 view) 是一套用于构建用户界面的渐进式框架。 ![](https://img.shields.io/github/stars/vuejs/vue.svg?style=social&label=Star)
-- [PReact](https://github.com/preactjs/preact) - Preact 是 React 的轻量化替代方案，仅有 3KB。并且提供了相同的 ES6 API，还具有组件和 Virtual DOM。 ![](https://img.shields.io/github/stars/preactjs/preact.svg?style=social&label=Star)
+- [Preact](https://github.com/preactjs/preact) - Preact 是 React 的轻量化替代方案，仅有 3KB。并且提供了相同的 ES6 API，还具有组件和 Virtual DOM。 ![](https://img.shields.io/github/stars/preactjs/preact.svg?style=social&label=Star)
 - [Angular](https://github.com/angular/angular) - 现代 Web 开发平台。 ![](https://img.shields.io/github/stars/angular/angular.svg?style=social&label=Star)
 - [Svelte](https://github.com/sveltejs/svelte) - Svelte 是一种全新的构建用户界面的方法，增强的Web应用程序。 ![](https://img.shields.io/github/stars/sveltejs/svelte.svg?style=social&label=Star)
