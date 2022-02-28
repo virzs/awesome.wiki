@@ -1,2 +1,2 @@
 - [Inquirer](https://github.com/SBoudrias/Inquirer.js) 通用的交互式命令行用户界面。 ![](https://img.shields.io/github/stars/SBoudrias/Inquirer.js?style=social)
-- [Commander](https://github.com/tj/commander.js) 完整的 node.js 命令行解决方案。 ![](https://img.shields.io/github/stars/SBoudrias/Inquirer.js?style=social)
+- [Commander](https://github.com/tj/commander.js) 完整的 node.js 命令行解决方案。 ![](https://img.shields.io/github/stars/tj/commander.js?style=social)
