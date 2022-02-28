@@ -1,13 +1,13 @@
 ## 目录
 - [HOME 首页](https://github.com/virzs/awesome/wiki)
-- Awesome Frontend 前端
-    - Awsome CSS
-        - [Awsome CSS Frame 框架](https://github.com/virzs/awesome/wiki/Awsome-CSS-Frame)
-        - [Awsome CSS Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-CSS-Animate)
-    - Awsome JS
-        - [Awsome JS Frame 框架](https://github.com/virzs/awesome/wiki/Awsome-JS-Frame)
-        - Awsome JS Format 格式化
-            - Awsome JS Format Number 格式化数字
-            - Awsome JS Format Date&&Time 格式化日期时间
-        - Awsome JS Animate 动画
+- Frontend 前端
+    - CSS
+        - [Frame 框架](https://github.com/virzs/awesome/wiki/Awsome-CSS-Frame)
+        - [Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-CSS-Animate)
+    - JS
+        - [Frame 框架](https://github.com/virzs/awesome/wiki/Awsome-JS-Frame)
+        - Format 格式化
+            - [Number 格式化数字](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Number)
+            - [Date&&Time 格式化日期时间](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Date&&Time)
+        - Animate 动画
 
