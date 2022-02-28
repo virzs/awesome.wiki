@@ -1,1 +1,1 @@
-- [Awsome CSS](./awsome css.md)
+- [Awsome CSS](https://github.com/virzs/awesome/wiki/Awsome-CSS)
