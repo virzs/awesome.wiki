@@ -1,0 +1,1 @@
+- [Shields](https://github.com/badges/shields) 生成SVG和光栅格式的简洁、一致和易读的徽章 ![](https://img.shields.io/github/stars/badges/shields?style=social)
