@@ -1,2 +1,11 @@
 - [dayjs](https://github.com/iamkun/dayjs) - 仅2KB，不可变的日期时间库。使用与Moment.js同样的API，Moment.js的替代库。 ![](https://img.shields.io/github/stars/iamkun/dayjs.svg?style=social&label=Star)
 - [moment](https://github.com/moment/moment) - 解析、校验、操作和显示日期。 ![](https://img.shields.io/github/stars/moment/moment.svg?style=social&label=Star)
+- [date-fns](https://github.com/date-fns/date-fns) - 现代JavaScript日期工具库。 ![](https://img.shields.io/github/stars/date-fns/date-fns.svg?style=social&label=Star)
+- [luxon](https://github.com/moment/luxon) - 用于处理日期和时间的库。 ![](https://img.shields.io/github/stars/moment/luxon.svg?style=social&label=Star)
+- [timeago.js](https://github.com/hustcc/timeago.js) - timeago.js是一个很小的（2.0 kb）库，用于使用 *** time ago 语句格式化日期。 ![](https://img.shields.io/github/stars/hustcc/timeago.js.svg?style=social&label=Star)
+  - [timeago-react](https://github.com/hustcc/timeago-react) - 简单高效的react组件使用 `*** time ago` 语句格式化日期。 例如：'3 hours ago'。 ![](https://img.shields.io/github/stars/hustcc/timeago-react.svg?style=social&label=Star)
+- [ms](https://github.com/vercel/ms) - 毫秒转换工具。 ![](https://img.shields.io/github/stars/vercel/ms.svg?style=social&label=Star)
+- [dateformat](https://github.com/felixge/node-dateformat) - 日期格式化。 ![](https://img.shields.io/github/stars/felixge/node-dateformat.svg?style=social&label=Star)
+- [pretty-ms](https://github.com/sindresorhus/pretty-ms) - 将毫秒转换为人类可读的字符串，如: `1337000000` → `15d 11h 23m 20s`。 ![](https://img.shields.io/github/stars/sindresorhus/pretty-ms.svg?style=social&label=Star)
+- [strftime](https://github.com/samsonjs/strftime) - JavaScript版时间格式化Strftime。 ![](https://img.shields.io/github/stars/samsonjs/strftime.svg?style=social&label=Star)
+- [date-utils](https://github.com/JerrySievert/date-utils) - 用于Node.js和浏览器的日期垫片（Polyfills）。 ![](https://img.shields.io/github/stars/JerrySievert/date-utils.svg?
