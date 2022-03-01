@@ -12,6 +12,7 @@
             - [Number 格式化数字](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Number)
             - [Date&&Time 格式化日期时间](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Date&&Time)
         - [Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-JS-Animate)
+        - [Tools 工具](https://github.com/virzs/awesome/wiki/Awsome-JS-Tools)
 - Afterend 后端
     - NodeJs
         - [Command 命令行](https://github.com/virzs/awesome/wiki/Awsome-NodeJs-Command)
