@@ -6,6 +6,8 @@
         - [Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-CSS-Animate)
     - JS
         - [Frame 框架](https://github.com/virzs/awesome/wiki/Awsome-JS-Frame)
+            - React
+                - [Component 组件](https://github.com/virzs/awesome/wiki/Awsome-JS-Frame-React-Component)
         - Format 格式化
             - [Number 格式化数字](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Number)
             - [Date&&Time 格式化日期时间](https://github.com/virzs/awesome/wiki/Awsome-JS-Format-Date&&Time)
