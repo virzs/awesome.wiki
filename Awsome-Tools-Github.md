@@ -1,1 +1,2 @@
 - [Shields](https://github.com/badges/shields) 生成SVG和光栅格式的简洁、一致和易读的徽章 ![](https://img.shields.io/github/stars/badges/shields?style=social)
+- [DownGit](https://github.com/MinhasKamal/DownGit) 快速创建 Github 资源下载链接 ![](https://img.shields.io/github/stars/MinhasKamal/DownGit?style=social)
