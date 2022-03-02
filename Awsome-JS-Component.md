@@ -1,0 +1,1 @@
+- [Sweet Alert2](https://github.com/sweetalert2/sweetalert2) 一个漂亮的，响应性的，可定制的，可访问的(wai-aria) javascript的弹出框 ![](https://img.shields.io/github/stars/sweetalert2/sweetalert2?style=social)
