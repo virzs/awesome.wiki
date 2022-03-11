@@ -19,3 +19,9 @@
 - [D Player](https://github.com/DIYgod/DPlayer) DPlayer 是一款可爱的 HTML5 弹幕视频播放器，可帮助人们轻松构建视频和弹幕。 ![](https://img.shields.io/github/stars/DIYgod/DPlayer?style=social)
 
 - [Chimee](https://github.com/Chimeejs/chimee) Chimee是由奇舞团开源的一套可扩展的H5组件化播放器框架，由奇舞团视频云前端团队结合在业务和视频编解码方向的沉淀积累倾心打造。Chimee支持MP4、M3U8、FLV等多种媒体格式，同时它也帮我们解决了大部分的兼容性、差异化问题，包括全屏、自动播放、内联播放、直播解码等常见媒体播放需求。通过便捷的可热插拔的插件开发，能满足业务方快速迭代、灰度发布等要求；让开发者能够更轻松快捷地完成不同业务场景下UI、广告等各种功能需求的开发。 ![](https://img.shields.io/github/stars/Chimeejs/chimee?style=social)
+
+## 引导提示
+
+- [Driver JS](https://github.com/kamranahmedse/driver.js) 强大的、高度可定制的JavaScript引擎，为项目添加引导提示 ![](https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social)
+
+- [Shepherd](https://github.com/shipshapecode/shepherd) 强大的引导提示库 ![](https://img.shields.io/github/stars/shipshapecode/shepherd?style=social)
