@@ -14,6 +14,8 @@
         - [Animate 动画](https://github.com/virzs/awesome/wiki/Awsome-JS-Animate)
         - [Tools 工具](https://github.com/virzs/awesome/wiki/Awsome-JS-Tools)
         - [Component 组件](https://github.com/virzs/awesome/wiki/Awsome-JS-Component)
+    - TS
+        - [Challenge 挑战/题目](https://github.com/virzs/awesome/wiki/Awsome-TS-Challenge)
 - Afterend 后端
     - NodeJs
         - [Command 命令行](https://github.com/virzs/awesome/wiki/Awsome-NodeJs-Command)
