@@ -1,2 +1,4 @@
 - [Lodash](https://github.com/lodash/lodash) Lodash 是一个一致性、模块化、高性能的 JavaScript 实用工具库。 ![](https://img.shields.io/github/stars/lodash/lodash?style=social)
 - [Spark MD5](https://github.com/satazor/js-spark-md5) 获取文件 md5 信息 ![](https://img.shields.io/github/stars/satazor/js-spark-md5?style=social)
+- [Dotenv](https://github.com/motdotla/dotenv) 从.env中为nodejs项目加载环境变量。 ![](https://img.shields.io/github/stars/motdotla/dotenv)
+- [Dotenv Cli](https://github.com/entropitor/dotenv-cli) 用于加载dotenv文件的命令行 ![](https://img.shields.io/github/stars/entropitor/dotenv-cli?style=social)
