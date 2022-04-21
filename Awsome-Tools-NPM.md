@@ -1,0 +1,1 @@
+- [NPM registry manager](https://github.com/Pana/nrm) 帮助快速切换 npm 下载源 ![](https://img.shields.io/github/stars/Pana/nrm?style=social)
