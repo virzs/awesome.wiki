@@ -4,6 +4,10 @@
 - [React Toast Notifications](https://github.com/jossmac/react-toast-notifications) 一个React通知提示组件 ![](https://img.shields.io/github/stars/jossmac/react-toast-notifications?style=social)
 - [Notistack](https://github.com/iamhosseindhv/notistack) Material 风格、高度可定制的通知提示组件 ![](https://img.shields.io/github/stars/iamhosseindhv/notistack?style=social)
 
+## 滚动
+
+- [React Scroll](https://github.com/fisshy/react-scroll) 用于动画垂直滚动的React组件 ![](https://img.shields.io/github/stars/fisshy/react-scroll?style=social)
+
 ## 其他
 
 - [React Flow](https://github.com/wbkd/react-flow) 快速构建可定制的流程图 ![](https://img.shields.io/github/stars/wbkd/react-flow?style=social)
