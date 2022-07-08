@@ -25,3 +25,7 @@
 - [Driver JS](https://github.com/kamranahmedse/driver.js) 强大的、高度可定制的JavaScript引擎，为项目添加引导提示 ![](https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social)
 
 - [Shepherd](https://github.com/shipshapecode/shepherd) 强大的引导提示库 ![](https://img.shields.io/github/stars/shipshapecode/shepherd?style=social)
+
+## 滚动
+
+- [Better Scroll](https://github.com/ustbhuangyi/better-scroll) 是一款重点解决移动端（已支持 PC）各种滚动场景需求的插件 ![](https://img.shields.io/github/stars/ustbhuangyi/better-scroll?style=social)
