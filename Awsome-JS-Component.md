@@ -29,3 +29,7 @@
 ## 滚动
 
 - [Better Scroll](https://github.com/ustbhuangyi/better-scroll) 是一款重点解决移动端（已支持 PC）各种滚动场景需求的插件 ![](https://img.shields.io/github/stars/ustbhuangyi/better-scroll?style=social)
+
+## 右键菜单
+
+- [Right Menu](https://github.com/buuing/right-menu) 一个支持 JS / TS / Vue / React 等多端框架的右键菜单插件 ![](https://img.shields.io/github/stars/buuing/right-menu?style=social)
