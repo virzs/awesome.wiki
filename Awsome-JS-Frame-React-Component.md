@@ -8,6 +8,10 @@
 
 - [React Scroll](https://github.com/fisshy/react-scroll) 用于动画垂直滚动的React组件 ![](https://img.shields.io/github/stars/fisshy/react-scroll?style=social)
 
+## 图片预览
+
+-[React Viewer](https://github.com/infeng/react-viewer) React图像查看器，支持旋转，缩放，缩放等 ![](https://img.shields.io/github/stars/infeng/react-viewer?style=social)
+
 ## 其他
 
 - [React Flow](https://github.com/wbkd/react-flow) 快速构建可定制的流程图 ![](https://img.shields.io/github/stars/wbkd/react-flow?style=social)
