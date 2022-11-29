@@ -10,7 +10,13 @@
 
 ## 图片预览
 
--[React Viewer](https://github.com/infeng/react-viewer) React图像查看器，支持旋转，缩放，缩放等 ![](https://img.shields.io/github/stars/infeng/react-viewer?style=social)
+- [React Viewer](https://github.com/infeng/react-viewer) React图像查看器，支持旋转，缩放，缩放等 ![](https://img.shields.io/github/stars/infeng/react-viewer?style=social)
+
+## 拖拽
+
+- [React Easy Sort](https://github.com/ValentinH/react-easy-sort) React拖拽组件，支持网格布局 ![](https://img.shields.io/github/stars/ValentinH/react-easy-sort?style=social)
+- [Dnd Kit](https://github.com/clauderic/dnd-kit) React的现代、轻量级、高性能、可访问和可扩展的拖放工具包。 ![](https://img.shields.io/github/stars/clauderic/dnd-kit?style=social)
+- [React Beautiful Dnd](https://github.com/atlassian/react-beautiful-dnd) 漂亮的和易于访问的拖放列表与React ![](https://img.shields.io/github/stars/atlassian/react-beautiful-dnd?style=social)
 
 ## 其他
 
