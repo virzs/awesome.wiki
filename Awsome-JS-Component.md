@@ -33,3 +33,7 @@
 ## 右键菜单
 
 - [Right Menu](https://github.com/buuing/right-menu) 一个支持 JS / TS / Vue / React 等多端框架的右键菜单插件 ![](https://img.shields.io/github/stars/buuing/right-menu?style=social)
+
+## 词云
+
+- [Word Cloud 2](https://github.com/timdream/wordcloud2.js) 词云生成js ![](https://img.shields.io/github/timdream/wordcloud2.js?style=social)
